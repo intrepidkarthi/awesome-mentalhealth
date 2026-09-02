@@ -19,6 +19,7 @@ A curated list of anything remotely related to mental health, sorted by alphabet
 ## Apps
 
 - [Calm](https://www.calm.com/) - Web & Mobile app that provides guided meditations, sleep stories, breathing programs, and relaxing    music to people experiencing stress and anxiety.
+- [DailyVox](https://getdailyvox.com) - Voice journal for iOS that tracks mood automatically. Speak an entry; on-device speech recognition transcribes it and sentiment analysis scores the mood, with no account and nothing leaving the phone.
 - [GG OCD](https://ggapps.net/2018/04/11/ggoc-ocd-training-app/) - Improves OCD symptoms by increasing the user's awareness of negative thoughts through short games.
 - [Headspace](https://www.headspace.com/) - Meditation in small bits and pieces.
 - [meQuilibrium](https://mequilibrium.com) - Web & mobile app that harnesses behavioral psychology to build resilience and agility.
